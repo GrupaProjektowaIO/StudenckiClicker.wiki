@@ -34,14 +34,14 @@ Właściwa rozgrywka (clicker):
 - po przetrwaniu studiów przez określony okres czasu (ustalony przez wybór kierunku), gracz wygrywa i otrzymuje permanentny bonus do jednej z głównych statystyk, które aplikuje się do następnych rozgrywek
 
 Kierunki:
-STUDIA PODYPLOMOWE: czas, łatwy poziom
-INFORMATYKA: zdrowie psychiczne, średni poziom
-MEDYCZNY: zdrowie fizyczne, najtrudniejszy kierunek
+- STUDIA PODYPLOMOWE: czas, łatwy poziom
+- INFORMATYKA: zdrowie psychiczne, średni poziom
+- MEDYCZNY: zdrowie fizyczne, najtrudniejszy kierunek
 
 
 poziom trudności:
-łatwy - 3 lata,
-średni - 5 lat,
-trudny - 6 lat,
+- łatwy - 3 lata,
+- średni - 5 lat,
+- trudny - 6 lat,
 
 Główny ekran rozgrywki clickera jako zapętlona animacja, najprawdopodobniej pixel-art. Tryb sesji zmienia kolor ekranu na odcienie czerwieni.
