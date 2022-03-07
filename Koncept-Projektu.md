@@ -6,6 +6,8 @@ Kompilator: PyCharm
 
 Biblioteki dodatkowe: PyGame
 
+Bazy danych: Firebase
+
 Skład Grupy: Jakub Pawelec, Mateusz Papis, Łukasz Bieniecki, Jakub Krawczyk
 
 Temat Projektu: Clicker o tematyce studenckiej
