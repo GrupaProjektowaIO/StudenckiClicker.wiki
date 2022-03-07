@@ -20,7 +20,7 @@ Właściwa rozgrywka (clicker):
 
 - gracz posiada trzy paski statystyk: Zdrowie fizyczne, Zdrowie psychiczne, Czas
 - statystyka czasu jest jedyną która stale się zmniejsza, pozozstałe dwie są tylko modyfikowane przez spełnianie lub niewypełnianie celów 
-- na główym ekranie pojawiają się "cele" w postaci grafik ze wkompowowanym miernikiem o różnej długości
+- na główym ekranie pojawiają się "cele" w postaci grafik ze wkomponowanym miernikiem o różnej długości
 - celem jest wypełnianie mierników poprzez klikanie na nie, sukces odzyskuje stracone statystyki, porażka zmniejsza aktualny stat statystyki
 - koniec aktualnej rozgrywki następuje gdy chociaż jedna statystyka spada do zera
 - system drugorzędnej progresji: osiągnięcia odblokowujące unikalne bonusy
