@@ -1,6 +1,9 @@
 Docelowa platforma: Android
+
 Język programowania: Python
+
 Kompilator: PyCharm
+
 Biblioteki dodatkowe: PyGame
 
 Skład Grupy: Jakub Pawelec, Mateusz Papis, Łukasz Bieniecki
