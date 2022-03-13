@@ -29,7 +29,7 @@ Temat Projektu: Clicker o tematyce studenckiej
 - po przetrwaniu studiów przez określony okres czasu (ustalony przez wybór kierunku), gracz wygrywa i otrzymuje permanentny bonus do jednej z głównych statystyk, które aplikuje się do następnych rozgrywek
 - po pokonaniu wszystkich trzech poziomów trudności odblokowuje się "tryb nieskończony", gdzie nie ma ograniczenia czasowego i celem gracza jest przetrwanie jak najdłużej
 
-**System drugorzędnej progresji: **
+**System drugorzędnej progresji:**
 
 - osiągnięcia odblokowujące unikalne bonusy
 - osiągnięcia odblokowuje się przez wypełnienie odpowiedniej ilości lub kombinacji celów
