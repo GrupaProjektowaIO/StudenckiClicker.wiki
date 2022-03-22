@@ -1,4 +1,4 @@
-Docelowa platforma: Android
+Docelowa platforma: PC
 
 Język programowania: Python
 
@@ -22,16 +22,16 @@ Temat Projektu: Clicker o tematyce studenckiej
 **Główna oś rozgrywki (clicker):**
 
 - gracz posiada trzy paski statystyk: Zdrowie fizyczne, Zdrowie psychiczne, Czas
-- statystyka czasu jest jedyną która stale się zmniejsza, pozozstałe dwie są tylko modyfikowane przez spełnianie lub niewypełnianie celów 
+- każda ze statystyk zaczyna pełna i z czasem spada 
 - na główym ekranie pojawiają się "cele" w postaci grafik ze wkomponowanym miernikiem o różnej długości
-- celem jest wypełnianie mierników poprzez klikanie na nie, sukces odzyskuje stracone statystyki, porażka zmniejsza aktualny stat statystyki
+- celem jest wypełnianie mierników poprzez klikanie na nie, sukces odzyskuje stracone statystyki
 - koniec aktualnej rozgrywki następuje gdy chociaż jedna statystyka spada do zera
-- po przetrwaniu studiów przez określony okres czasu (ustalony przez wybór kierunku), gracz wygrywa i otrzymuje permanentny bonus do jednej z głównych statystyk, które aplikuje się do następnych rozgrywek
+- po przetrwaniu studiów przez określony okres czasu (ustalony przez wybór kierunku), gracz wygrywa i otrzymuje permanentny bonus do jednej z głównych statystyk, które aplikuje się do następnych rozgrywek (jedna ze statystyk spada wolniej)
 - po pokonaniu wszystkich trzech poziomów trudności odblokowuje się "tryb nieskończony", gdzie nie ma ograniczenia czasowego i celem gracza jest przetrwanie jak najdłużej
 
 **System drugorzędnej progresji:**
 
-- osiągnięcia odblokowujące unikalne bonusy
+- osiągnięcia odblokowujące unikalne bonusy (na daną sesję rozgrywki)
 - osiągnięcia odblokowuje się przez wypełnienie odpowiedniej ilości lub kombinacji celów
 - każde odblokowanie osiągnięcia dopisuje je do spisu w głównym menu
 - _w zależności od dalszych czynników:_ osiągnięcia mogą odblokować kosmetyczne przedmioty do personalizacji awatara gracza
@@ -46,9 +46,9 @@ Temat Projektu: Clicker o tematyce studenckiej
 
 **Kierunki:**
 
-- STUDIA PODYPLOMOWE: czas, łatwy poziom
-- INFORMATYKA: zdrowie psychiczne, średni poziom
-- MEDYCZNY: zdrowie fizyczne, najtrudniejszy kierunek
+- STUDIA PODYPLOMOWE: łatwy poziom, nagroda: czas
+- INFORMATYKA: średni poziom, nagroda: zdrowie psychiczne
+- MEDYCZNY: najtrudniejszy kierunek, nagroda: zdrowie fizyczne
 
 **poziom trudności:**
 
@@ -62,4 +62,4 @@ Główny ekran rozgrywki clickera jako zapętlona animacja, najprawdopodobniej p
 
 - zapisywanie postępów gracza (zaliczeń "kierunków", odkryte osiągnięcia, odblokowane przedmioty kosmetyczne, personalny rekord trybu nieskończonego)
 - globalny ranking graczy na podstawie najdłuższego czasu z trybu nieskończonego
-- autoryzacja na podstawie kont obsługiwanych przez Firebase (Google, Twitter, Facebook, GitHub, telefon komórkowy), ewewntualna integracja z osiągnięciami z kont Google Play
+- autoryzacja na podstawie kont obsługiwanych przez Firebase
