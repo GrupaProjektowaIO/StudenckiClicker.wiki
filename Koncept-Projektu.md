@@ -14,7 +14,6 @@ Temat Projektu: Clicker o tematyce studenckiej
 
 **Początek rozgrywki (pre-game):**
 
-- początek rozgrywki w formie okien dialgowych z animacjami (animacja z "wyrzucaniem" gracza od budynku do budynku)
 - wybór początkowych bonusów jako wybór "matury"
 - wybór poziomu trudności jako wybór kierunku studiów
 - po wyborach następuje właściwa rozgrywka
@@ -23,7 +22,7 @@ Temat Projektu: Clicker o tematyce studenckiej
 
 - gracz posiada trzy paski statystyk: Zdrowie fizyczne, Zdrowie psychiczne, Czas
 - każda ze statystyk zaczyna pełna i z czasem spada 
-- na główym ekranie pojawiają się "cele" w postaci grafik ze wkomponowanym miernikiem o różnej długości
+- na głównym ekranie pojawiają się "cele" w postaci grafik ze wkomponowanym miernikiem o różnej długości
 - celem jest wypełnianie mierników poprzez klikanie na nie, sukces odzyskuje stracone statystyki
 - koniec aktualnej rozgrywki następuje gdy chociaż jedna statystyka spada do zera
 - po przetrwaniu studiów przez określony okres czasu (ustalony przez wybór kierunku), gracz wygrywa i otrzymuje permanentny bonus do jednej z głównych statystyk, które aplikuje się do następnych rozgrywek (jedna ze statystyk spada wolniej)
@@ -56,7 +55,7 @@ Temat Projektu: Clicker o tematyce studenckiej
 - średni - 5 lat,
 - trudny - 6 lat,
 
-Główny ekran rozgrywki clickera jako zapętlona animacja, najprawdopodobniej pixel-art. Tryb sesji zmienia kolor ekranu na odcienie czerwieni.
+Główny ekran rozgrywki clickera jako pokój studencki, najprawdopodobniej pixel-art. Tryb sesji zmienia kolor ekranu na odcienie czerwieni.
 
 **Zastosowanie bazy danych:**
 
