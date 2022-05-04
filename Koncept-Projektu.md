@@ -33,7 +33,6 @@ Temat Projektu: Clicker o tematyce studenckiej
 - osiągnięcia odblokowujące unikalne bonusy (na daną sesję rozgrywki)
 - osiągnięcia odblokowuje się przez wypełnienie odpowiedniej ilości lub kombinacji celów
 - każde odblokowanie osiągnięcia dopisuje je do spisu w głównym menu
-- _w zależności od dalszych czynników:_ osiągnięcia mogą odblokować kosmetyczne przedmioty do personalizacji awatara gracza
 
 **Tryb "sesji":**
 
