@@ -59,5 +59,4 @@ Główny ekran rozgrywki clickera jako pokój studencki, najprawdopodobniej pixe
 **Zastosowanie bazy danych:**
 
 - zapisywanie postępów gracza (zaliczeń "kierunków", odkryte osiągnięcia, odblokowane przedmioty kosmetyczne, personalny rekord trybu nieskończonego)
-- globalny ranking graczy na podstawie najdłuższego czasu z trybu nieskończonego
 - autoryzacja na podstawie kont obsługiwanych przez Firebase
